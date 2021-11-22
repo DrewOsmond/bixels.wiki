@@ -14,7 +14,7 @@
 - As a guest user, I want the flexibility to create and reopen canvases, so that I can work on my canvases when I want. 
   - When I'm on the library:
       - I would like the website to direct me to the saved canvas I clicked on.
-    - I would like to opt to change or adjust my canvases, so I can organize my work.
+    - I want the ability to change or adjust my canvases, so I can organize my work.
       - I can click on the trash button to select and delete multiple canvases.
       - When I'm going to delete the canvases, I want a message asking if I'm sure, for if I made a mistake with deleting.
       - If I double-click on the name, I can change the canvas’ name.
