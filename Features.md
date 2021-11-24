@@ -1,24 +1,22 @@
-### New account creation, log in, log out
+### All Users
 
-- Users will have their current canvas stored in local cache
-- Logged in users can save their canvases to their library
+- All users will have their data stored in local cache.
 
 ### Canvas Library
 
-- All saved canvases, by logged in users, are displayed here
-- Logged in users can resume working on a canvas by clicking on it
-- Logged in users can delete multiple selected canvases
-- Logged in users can search for canvas name 
-- Double clicking on name will change the title of the canvas
+- All created canvases are displayed here.
+- Users can resume working on a canvas by clicking on it.
+- Users can delete multiple selected canvases.
+- Users can search for canvas name.
+- Double clicking on name will change the title of the canvas.
+- Users can add a total of 6 canvases.
 
 
 ### Canvas
 
-- User can save image to their computer
-- User can utilize undo and redo on their canvas
-- Canvas has a brush, a eraser, and a fill tool
-- User can use colorpicker square to adjust and change colors
-- User can use opacity slider to adjust the brush and the eraser opacity
-- User can add multiple layers on the layer panel
-- User can change the name of the layers, as well as re-order it
-- Visibility of layers is toggleable
+- Users can save image to their computer.
+- Canvas has a brush, eraser, and fill tool.
+- Users can use hue square to adjust and change colors.
+- Users can use opacity slider to adjust the brush and the eraser opacity.
+- Users can add a total of 10 layers.
+- Visibility of layers is toggle-able.
